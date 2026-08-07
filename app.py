@@ -5,7 +5,7 @@ import os
 # Ensure src directory is in Python path
 sys.path.append(os.path.join(os.path.dirname(__file__), "src"))
 
-from query_engine import HybridRAGEngine
+from src.query_engine import HybridRAGEngine
 
 # Page configuration
 st.set_page_config(
